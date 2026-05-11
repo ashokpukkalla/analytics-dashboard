@@ -1,0 +1,78 @@
+.top-products {
+  display: flex;
+  flex-direction: column;
+}
+
+.products-list {
+  padding: 8px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background 0.15s ease;
+}
+
+.product-row:hover {
+  background: #f9fafb;
+}
+
+.product-rank {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6366f1;
+  min-width: 28px;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.product-item-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-sales {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.product-revenue {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  min-width: 90px;
+  text-align: right;
+}
+
+.product-growth {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  min-width: 60px;
+  justify-content: flex-end;
+}
+
+.product-growth.positive {
+  color: #10b981;
+}
+
+.product-growth.negative {
+  color: #ef4444;
+}

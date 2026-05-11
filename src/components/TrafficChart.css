@@ -1,0 +1,64 @@
+.traffic-chart {
+  display: flex;
+  flex-direction: column;
+}
+
+.traffic-body {
+  padding: 16px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.traffic-pie {
+  margin-bottom: 16px;
+}
+
+.traffic-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.traffic-legend-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.traffic-legend-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.traffic-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.traffic-label {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.traffic-legend-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.traffic-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.traffic-pct {
+  font-size: 12px;
+  color: #9ca3af;
+  min-width: 42px;
+  text-align: right;
+}
